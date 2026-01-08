@@ -1,0 +1,22 @@
+# Loads default set of integrations. Do not remove.
+default_config:
+
+ovh:
+  domain: casa.mereu.online
+  username: mereu.online-unifi
+  password: "!6UrG4v@kRE4AY"
+
+
+http:
+  use_x_forwarded_for: true
+  trusted_proxies:
+    - 54.36.60.76
+    - 10.0.78.200
+
+# Load frontend themes from the themes folder
+frontend:
+  themes: !include_dir_merge_named themes
+
+automation: !include automations.yaml
+script: !include scripts.yaml
+scene: !include scenes.yaml
